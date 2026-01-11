@@ -1,0 +1,5 @@
+2026-01-06 19:30:59 INFO  TC_001_AccounttRegistrationTest:21 - ***Starting Account testcase***
+2026-01-06 19:30:59 INFO  TC_001_AccounttRegistrationTest:26 - ***Clicking Myaccount***
+2026-01-06 19:30:59 INFO  TC_001_AccounttRegistrationTest:29 - ***Register page***
+2026-01-06 19:30:59 INFO  TC_001_AccounttRegistrationTest:32 - ***Providing details***
+2026-01-06 19:31:01 INFO  TC_001_AccounttRegistrationTest:48 - ***Closing Account testcase***
