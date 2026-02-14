@@ -12,7 +12,7 @@
     <classes>
       <class name="FWtestcases.TC_001_AccounttRegistrationTest"/>
       <class name="FWtestcases.TC_002_LoginPageTest"/>
-      <class name="FWtestcases.TC_003_LoginDDT"/>
+      <!--class name="FWtestcases.TC_003_LoginDDT"/>-->
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

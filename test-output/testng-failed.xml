@@ -8,13 +8,13 @@
     <parameter name="os" value="Windows"/>
     <parameter name="Browser" value="Chrome"/>
     <classes>
-      <class name="FWtestcases.TC_003_LoginDDT">
+      <class name="FWtestcases.TC_005_AddtocartTest2">
         <methods>
           <include name="teardown"/>
           <include name="setup"/>
-          <include name="verifydatadriver" invocation-numbers="0 1 2"/>
+          <include name="ADDCART2" invocation-numbers="0"/>
         </methods>
-      </class> <!-- FWtestcases.TC_003_LoginDDT -->
+      </class> <!-- FWtestcases.TC_005_AddtocartTest2 -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

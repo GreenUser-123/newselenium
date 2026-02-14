@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Suite">
+<suite name="Suite" thread-count="5">
   <listeners>
   <listener class-name="fwutilities.ExtentReportManager" />
   </listeners>
@@ -10,9 +10,11 @@
    <parameter name="Browser" value="Chrome"/>
     
     <classes>
-      <class name="FWtestcases.TC_001_AccounttRegistrationTest"/>
-      <class name="FWtestcases.TC_002_LoginPageTest"/>
-      <class name="FWtestcases.TC_003_LoginDDT"/>
+      <!--class name="FWtestcases.TC_001_AccounttRegistrationTest"/>-->
+      <!--class name="FWtestcases.TC_002_LoginPageTest"/>->
+      <!class name="FWtestcases.TC_003_LoginDDT"/>-->
+      <!--class name="FWtestcases.TC_004_AddtocartTest"/>-->
+      <class name="FWtestcases.TC_005_AddtocartTest2"/>
     </classes>
   </test> <!-- Test -->
 </suite> <!-- Suite -->

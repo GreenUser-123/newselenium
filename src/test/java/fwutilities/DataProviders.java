@@ -28,7 +28,55 @@ public class DataProviders {
 	return logindata;//returning two dimension array
 				
 	}
+
+	@DataProvider(name="searchdata")
+	public String[][] getdata() throws IOException{
+		
+		String path=".\\testdata1\\Testdata2.xlsx";
+		
+		ExcelUtility xcl=new ExcelUtility(path);
+		
+		int totalrows=xcl.getRowCount("Sheet1");
+		int totalcol=xcl.getCellCount("Sheet1",1);
+		
+		String productdata[][]=new String[totalrows][totalcol];
+		
+		for(int i=1;i<=totalrows;i++) 
+		{
+			for(int j=0;j<totalcol;j++)
+			{
+				productdata[i-1][j]=xcl.getCellData("Sheet1", i, j);
+			}
+		}
+		return productdata;
+	}
+		
+	@DataProvider(name="searchdata2")	
+	public String[][] getdata2() throws IOException{
+		
+		String path=".\\testdata1\\Testdata3.xlsx";
+		
+		ExcelUtility xcl2=new ExcelUtility(path);
+		
+		int totalrow=xcl2.getRowCount("Sheet1");
+		int totalcol=xcl2.getCellCount("Sheet1",1);
+		
+		String productdata[][]=new String[totalrow][totalcol];
+		
+		for(int i=1;i<=totalrow;i++)
+		{
+			for(int j=0;j<totalcol;j++) {
+				
+				productdata[i-1][j]=xcl2.getCellData("Sheet1", i, j);
+			}
+		}
+		return productdata;
+	}
+
 	
+		
+		
+	}
 
 
-}
+
